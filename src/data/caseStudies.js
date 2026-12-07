@@ -2,6 +2,15 @@ import { DELIVERY_HUB_REEL, HSA_REEL, COMMUNICATION_REEL, CHATBOT_REEL } from ".
 
 export const CASE_STUDIES = [
   {
+    id: "one-click-every-answer",
+    status: "LIVE",
+    title: "One Click, Every Answer",
+    suffix: " - a chatbot for benefit questions, HSA balance, adding a dependent, and everything in between",
+    href: "#",
+    reel: CHATBOT_REEL,
+    hasPage: true,
+  },
+  {
     id: "setup-to-enrolled",
     status: "LIVE",
     title: "Setup to Enrolled",
@@ -26,15 +35,6 @@ export const CASE_STUDIES = [
     suffix: " - decades-old configuration, rebuilt as a single destination",
     href: "#",
     reel: DELIVERY_HUB_REEL,
-    hasPage: true,
-  },
-  {
-    id: "one-click-every-answer",
-    status: "LIVE",
-    title: "One Click, Every Answer",
-    suffix: " - a chatbot for benefit questions, HSA balance, adding a dependent, and everything in between",
-    href: "#",
-    reel: CHATBOT_REEL,
     hasPage: true,
   },
 ];
